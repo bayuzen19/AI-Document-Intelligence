@@ -1,0 +1,16 @@
+python-dotenv
+pandas
+pydantic
+
+pymupdf
+pdfplumber
+
+
+# RAG Pipeline
+langchain
+langchain-openai
+chromadb
+
+fastapi
+uvicorn
+jupyter
